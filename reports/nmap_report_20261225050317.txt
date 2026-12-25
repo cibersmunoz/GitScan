@@ -1,0 +1,11 @@
+# Nmap 7.98 scan initiated Fri Dec 25 05:03:11 2026 as: nmap -oN nmap_report.txt nike.com
+Nmap scan report for nike.com (3.163.175.77)
+Host is up (0.0078s latency).
+Other addresses for nike.com (not scanned): 3.163.175.122 3.163.175.30 3.163.175.113
+rDNS record for 3.163.175.77: server-3-163-175-77.sea90.r.cloudfront.net
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+# Nmap done at Fri Dec 25 05:03:16 2026 -- 1 IP address (1 host up) scanned in 5.33 seconds
